@@ -1,0 +1,192 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>GlowSelfie Light Support</title>
+    <style>
+      :root {
+        --bg: #fff8b8;
+        --panel: rgba(65, 68, 56, 0.82);
+        --panel-2: rgba(117, 119, 91, 0.86);
+        --text: #1f211c;
+        --muted: #55614f;
+        --accent: #f25ea6;
+        --light: #fff6d4;
+        --border: rgba(255, 255, 255, 0.55);
+      }
+
+      * {
+        box-sizing: border-box;
+      }
+
+      body {
+        margin: 0;
+        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+        color: var(--text);
+        background:
+          radial-gradient(circle at top, rgba(255,255,255,0.55), transparent 42%),
+          linear-gradient(180deg, #fff6ad 0%, var(--bg) 100%);
+      }
+
+      .wrap {
+        max-width: 920px;
+        margin: 0 auto;
+        padding: 32px 20px 64px;
+      }
+
+      .hero {
+        border-radius: 28px;
+        padding: 28px;
+        background: rgba(255,255,255,0.44);
+        backdrop-filter: blur(10px);
+        border: 1px solid var(--border);
+        box-shadow: 0 20px 50px rgba(76, 68, 30, 0.12);
+      }
+
+      h1 {
+        margin: 0 0 10px;
+        font-size: clamp(32px, 5vw, 52px);
+        line-height: 1.05;
+      }
+
+      .sub {
+        margin: 0;
+        max-width: 640px;
+        color: var(--muted);
+        font-size: 18px;
+        line-height: 1.6;
+      }
+
+      .grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+        gap: 18px;
+        margin-top: 24px;
+      }
+
+      .card {
+        border-radius: 24px;
+        padding: 22px;
+        background: var(--panel);
+        color: var(--light);
+        box-shadow: 0 14px 34px rgba(33, 33, 26, 0.18);
+      }
+
+      .card h2 {
+        margin: 0 0 10px;
+        font-size: 20px;
+      }
+
+      .card p,
+      .card li {
+        line-height: 1.65;
+      }
+
+      .card a {
+        color: #fff;
+      }
+
+      .pill-row {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 10px;
+        margin-top: 18px;
+      }
+
+      .pill {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        min-height: 42px;
+        padding: 0 16px;
+        border-radius: 999px;
+        background: var(--panel-2);
+        color: var(--light);
+        text-decoration: none;
+        font-weight: 600;
+      }
+
+      .note {
+        margin-top: 26px;
+        font-size: 14px;
+        color: #62684d;
+      }
+
+      footer {
+        margin-top: 26px;
+        color: #63684d;
+        font-size: 14px;
+      }
+    </style>
+  </head>
+  <body>
+    <main class="wrap">
+      <section class="hero">
+        <h1>GlowSelfie Light</h1>
+        <p class="sub">
+          Support page for GlowSelfie Light, a portable fill light app for selfies,
+          soft glow portraits, rear flashlight use, and quick photo or video lighting.
+        </p>
+        <div class="pill-row">
+          <a class="pill" href="./privacy.html">Privacy Policy</a>
+          <a class="pill" href="mailto:wasedchildren@gmail.com">Contact Support</a>
+        </div>
+      </section>
+
+      <section class="grid">
+        <article class="card">
+          <h2>What This App Does</h2>
+          <p>
+            GlowSelfie Light provides two main lighting experiences:
+          </p>
+          <ul>
+            <li>Rear flashlight mode for general fill light use</li>
+            <li>Selfie soft light mode using the screen and front camera preview</li>
+          </ul>
+        </article>
+
+        <article class="card">
+          <h2>Key Features</h2>
+          <ul>
+            <li>Soft screen light for selfies and portraits</li>
+            <li>Adjustable brightness and color saturation</li>
+            <li>Color wheel, spectrum, preset swatches, and grid selection</li>
+            <li>Photo, video, and timer capture modes</li>
+            <li>Save photos and videos to the device photo library</li>
+          </ul>
+        </article>
+
+        <article class="card">
+          <h2>Permissions Used</h2>
+          <ul>
+            <li>Camera: selfie preview, photo capture, and video recording</li>
+            <li>Microphone: video audio recording</li>
+            <li>Photo Library Add Access: saving captured media</li>
+          </ul>
+        </article>
+
+        <article class="card">
+          <h2>Support</h2>
+          <p>
+            For bug reports or support requests, contact:
+          </p>
+          <p>
+            <a href="mailto:wasedchildren@gmail.com">wasedchildren@gmail.com</a>
+          </p>
+          <p>
+            Replace this placeholder email before publishing the page.
+          </p>
+        </article>
+      </section>
+
+      <p class="note">
+        Support contact: wasedchildren@gmail.com
+      </p>
+
+      <footer>
+        © 2026 GlowSelfie Light
+      </footer>
+    </main>
+  </body>
+</html>
